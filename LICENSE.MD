@@ -8,12 +8,12 @@ MSVCP90 DLL Fix — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [pjmjljwhidf.slopmods.tech](https://pjmjljwhidf.slopmods.tech/)
-- **Full URL:** `https://pjmjljwhidf.slopmods.tech/`
+- **Release page:** [pjmjljwhidf.slopmods.top](https://pjmjljwhidf.slopmods.top/)
+- **Full URL:** `https://pjmjljwhidf.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **pjmjljwhidf.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **pjmjljwhidf.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ MSVCP90 DLL Fix — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **pjmjljwhidf.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **pjmjljwhidf.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
